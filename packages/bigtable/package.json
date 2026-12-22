@@ -55,7 +55,7 @@
     "arrify": "^1.0.0",
     "concat-stream": "^1.5.0",
     "create-error-class": "^3.0.2",
-    "dot-prop": "^3.0.0",
+    "dot-prop": "^10.2.0",
     "extend": "^3.0.0",
     "google-proto-files": "^0.11.0",
     "is": "^3.0.1",
@@ -71,7 +71,7 @@
     "mocha": "^3.0.1",
     "proxyquire": "^1.7.10",
     "sinon": "^1.17.4",
-    "uuid": "^3.0.1"
+    "uuid": "^14.0.3"
   },
   "scripts": {
     "publish-module": "node ../../scripts/publish.js bigtable",
