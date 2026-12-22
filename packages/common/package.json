@@ -60,7 +60,7 @@
   "devDependencies": {
     "mocha": "^3.2.0",
     "proxyquire": "^1.7.10",
-    "uuid": "^3.0.1"
+    "uuid": "^14.0.3"
   },
   "scripts": {
     "publish-module": "node ../../scripts/publish.js common",
